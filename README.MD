@@ -15,4 +15,4 @@ ${\textsf{\color{#dec7ff} They }}$
 
  　⠀ 　 ${\textsf{\color{#b9c8ff} <3 My specials: }}$ @bowawaoo @100bottlesofglue @kirimikuna @ilovemanasama123 @50Lob @ramunelemon
 
- ⠀ ⠀ ⠀ ⠀ 　 　⠀ 　 　⠀ ⠀ ⠀ ⠀　 　⠀ 　 　⠀  ⠀　⠀ 　 　⠀  Ი 𐑼 　❛❛ 　　[Fluffle](https://fluffle.cc/lithuanianrepublic)　　[ata](https://7thstreet.atabook.org/)
+ ⠀ ⠀ ⠀ ⠀ 　 　⠀ 　 　⠀ ⠀ ⠀ ⠀　 　⠀ 　 　⠀  ⠀　⠀ 　 　⠀  Ი 𐑼 　❛❛ 　　[Rentry](https://rentry.co/7thStreet) < PC/Tablet recommended.　　[ata](https://7thstreet.atabook.org/)
